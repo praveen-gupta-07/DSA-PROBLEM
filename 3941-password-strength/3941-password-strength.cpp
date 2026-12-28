@@ -11,20 +11,15 @@ public:
             return 5;
         }
     }
-
     int passwordStrength(string password) {
         unordered_map<char,int> mp;
-
         for(int i=0;i<password.size();i++){
             mp[password[i]]++;
         }
-
         int ans=0;
-
         for(auto it:mp){
             ans+=check(it.first);
         }
-
         return ans;
     }
 };
