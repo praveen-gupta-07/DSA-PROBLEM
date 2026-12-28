@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3842-toggle-light-bulbs](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3842-toggle-light-bulbs) |
+| [3941-password-strength](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3941-password-strength) |
 | [3945-digit-frequency-score](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3945-digit-frequency-score) |
 ## Math
 |  |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3884-first-matching-character-from-both-ends](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3931-check-adjacent-digit-differences) |
+| [3941-password-strength](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/3941-password-strength) |
 ## Array
 |  |
 | ------- |
