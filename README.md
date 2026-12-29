@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0697-degree-of-an-array) |
 | [0771-jewels-and-stones](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0771-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0791-custom-sort-string) |
+| [0819-most-common-word](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [1189-maximum-number-of-balloons](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/1189-maximum-number-of-balloons) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0771-jewels-and-stones) |
 | [0791-custom-sort-string](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0791-custom-sort-string) |
 | [0796-rotate-string](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0796-rotate-string) |
+| [0819-most-common-word](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0884-uncommon-words-from-two-sentences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0942-di-string-match](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0942-di-string-match) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0735-asteroid-collision) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0819-most-common-word](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0819-most-common-word) |
 | [0832-flipping-an-image](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0832-flipping-an-image) |
 | [0877-stone-game](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0877-stone-game) |
 | [0896-monotonic-array](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0896-monotonic-array) |
@@ -690,6 +693,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0387-first-unique-character-in-a-string) |
 | [0561-array-partition](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0561-array-partition) |
+| [0819-most-common-word](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0819-most-common-word) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1051-height-checker](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/1051-height-checker) |
 | [1189-maximum-number-of-balloons](https://github.com/mrpraveengupta077-collab/DSA-PROBLEM/tree/master/1189-maximum-number-of-balloons) |
